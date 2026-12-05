@@ -13,8 +13,12 @@
 
 ## 下载指引
 
-- 本 GitHub 仓库仅收录说明文档与配置示例，**不包含**任何 `.jar` / `.zip` / 地图 / 服务端本体等大文件。
+- **完整资源包**：见本仓库 [Releases](https://github.com/CinMnya/bedwars-hyt-index/releases/tag/v1.0-fullpack)，含 `fullpack.zip`（完整整合包，约 450 MB）与 `serverpack.zip`（服务端目录，约 760 MB）。
 - 下载后请自行校验文件完整性，并遵守原作者的使用条款。
+
+## 相关仓库
+
+- **[hyt-restore](https://github.com/CinMnya/hyt-restore)** —— 花雨庭地图合集（150 张地图，7z / zip 双格式）。
 
 ## 开源协议致谢
 
